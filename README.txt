@@ -1,4 +1,4 @@
-DATA STRUCTURES & ALGORITHMS VISUALIZER  (pure Python + Tkinter)   -   version 3.0
+DATA STRUCTURES & ALGORITHMS VISUALIZER  (pure Python + Tkinter)   -   version 3.1
 ================================================================================
 HOW TO RUN
   1. Keep ALL the files in one folder.
@@ -18,6 +18,11 @@ WHAT IS IN IT
   Study & Quiz    : 25 topics, 79 exam questions (28 are classic trap questions) + random quizzes
   Screen          : LEFT = controls | CENTRE = animation + pseudocode + history | RIGHT = list of topics
                     Double-click (or hold 3 seconds) any item on the right to see its real source code.
+  Real-World      : "Real-World Campus" button (top bar) - a Smart Campus Manager where
+                    sorting, searching, Stack (undo), Queue (help desk), BST (roll index)
+                    and Graph BFS/DFS (campus routes) solve one real problem together.
+                    Data is stored locally in data/campus.db (SQLite) and reports
+                    (.txt + .csv) are written to the reports/ folder.
   Extras          : pseudocode line highlighting, Previous / Next step, progress bar, speed slider,
                     stable / not-stable label, load numbers from a file, export history (.txt / .csv)
                     and pictures (.png / .ps), sound effects (mute button), dark / light theme,
@@ -38,3 +43,6 @@ FILES
   windows.py      code viewer, Help / About, splash screen, welcome page, guided tour
   analysis.py     measures the algorithms for the charts
   sound.py, settings.py, theme.py   sound effects, saved choices (settings.json), colours + widgets
+  real_world.py   Smart Campus Manager logic (local SQLite storage, reports)
+  real_world_ui.py Smart Campus Manager window
+  tests/          tests:  python -m unittest discover -s tests -v

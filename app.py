@@ -26,6 +26,7 @@ import analysis
 import animations
 import catalog
 import race
+import real_world_ui
 import settings
 import sound
 import study
@@ -156,6 +157,9 @@ class App:
                  font=(FONT, 22, "bold")).pack(side="left")
         self.header_btns = tk.Frame(header, bg=BG)
         self.header_btns.pack(side="right")
+        FlatButton(self.header_btns, "Real-World Campus", self.open_real_world,
+                   bg=GREEN, fg="white", font=(FONT, 10, "bold"),
+                   padx=16, pady=7).pack(side="left", padx=3)
         FlatButton(self.header_btns, "Study & Quiz", self.open_study, bg=BLUE, fg="white",
                    font=(FONT, 10, "bold"), padx=16, pady=7).pack(side="left", padx=3)
         FlatButton(self.header_btns, "Help / About", self.open_help, padx=12, pady=7).pack(side="left", padx=3)
@@ -542,6 +546,11 @@ class App:
 
     def open_study(self):
         return self._open("study", lambda: study.StudyWindow(self.root, self))
+
+    def open_real_world(self):
+        """Smart Campus Manager: every data structure solving one real
+        problem, with local SQLite storage and reports."""
+        return self._open("real_world", lambda: real_world_ui.RealWorldWindow(self.root))
 
     def open_help(self):
         return self._open("help", lambda: windows.HelpWindow(self.root))

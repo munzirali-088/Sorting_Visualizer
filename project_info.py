@@ -10,5 +10,5 @@ PROJECT = {
     "university": "[ University Of Layyah (UL) ]",
     "department": "Department of Artificial Intelligence",
     "teacher": "[ M. Arshad ]",
-    "version": "3.0",
+    "version": "3.1",
 }

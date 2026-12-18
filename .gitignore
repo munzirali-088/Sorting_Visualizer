@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Local storage and generated reports (created on the user's computer)
+data/*.db
+reports/
